@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "会话导出 Markdown",
+    "description": "把当前会话导出成 Markdown：每轮「我」与「AI」的问答完整保留，正文标题自动下沉到结构标题之下，图片复制到 assets/ 并以相对路径引用。文件直接写进当前会话的项目根目录，/md 会回报完整路径。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "dsh-session-markdown",
+  "version": "0.5.0",
+  "private": true,
+  "type": "module",
+  "description": "Export the current DSH session as a Markdown file: every user and assistant turn, nested headings, images copied into assets/ with relative links. One /md command; no reasoning chain, no tool noise.",
+  "license": "MIT",
+  "author": "xingyejiu237",
+  "icon": "./icon.svg",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "markdown",
+    "export",
+    "session"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xingyejiu237/dsh-session-markdown.git"
+  },
+  "homepage": "https://github.com/xingyejiu237/dsh-session-markdown#readme",
+  "bugs": {
+    "url": "https://github.com/xingyejiu237/dsh-session-markdown/issues"
+  },
+  "main": "index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.mjs",
+    "lib/render.mjs",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

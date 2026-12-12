@@ -1,0 +1,11 @@
+# dsh-session-markdown bundle layer.
+#
+# `insert` adds this plugin's row. `name` is resolved through the profile's
+# node_modules; it matches this package's own name, so
+# `dsh plugin --profile <p> add dsh-session-markdown` registers the row too.
+#
+# The plugin needs no configuration: the export directory is the optional
+# /md argument and defaults to the Session working directory.
+- insert:
+    - id: session-markdown
+      name: dsh-session-markdown

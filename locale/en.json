@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session Markdown export",
+    "description": "Export the current Session as Markdown: every user and assistant turn is kept, message headings are demoted below the structural ones, and images are copied into assets/ with relative links. The file is written into the Session working directory and /md reports the full path.",
+    "detail": "docs/DETAIL.md"
+  }
+}
