@@ -5,16 +5,18 @@
 ## 安装
 
 ```shell
-dsh plugin --profile desktop add dsh-session-markdown
-```
-
-也可以直接从 GitHub 装：
-
-```shell
 dsh plugin --profile desktop add github:xingyejiu237/dsh-session-markdown
 ```
 
+本地源码目录安装（开发调试用）：
+
+```shell
+dsh plugin --profile desktop add <本地源码目录>
+```
+
 装完重启 DSH，输入框里就有 `/md`。
+
+> 本插件尚未发布到 npm，请用上面的 GitHub 或本地目录方式安装。
 
 ## 用法
 
