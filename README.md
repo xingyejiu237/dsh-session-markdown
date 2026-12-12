@@ -5,6 +5,12 @@
 ## 安装
 
 ```shell
+dsh plugin --profile desktop add dsh-session-markdown
+```
+
+也可以直接从 GitHub 装：
+
+```shell
 dsh plugin --profile desktop add github:xingyejiu237/dsh-session-markdown
 ```
 
